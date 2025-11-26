@@ -1,0 +1,15 @@
+{
+  "name": "review-site-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "nuxt": "^3.7.1",
+    "vue": "^3.3.4",
+    "fuse.js": "^6.6.2"
+  }
+}

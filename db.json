@@ -1,0 +1,14 @@
+{
+  "reviews": [
+    {"id":1,"slug":"starlight-echoes","title":"Starlight Echoes","author":"A. T. Rivera","rating":8.5,"short_description":"Thought-provoking sci-fi drama","full_review":"<p>Blends intimate character work with large-scale ideas.</p>"},
+    {"id":2,"slug":"the-paper-city","title":"The Paper City","author":"H. Chen","rating":9,"short_description":"Literary mystery set in a metropolis","full_review":"<p>Masterclass in atmosphere and intrigue.</p>"},
+    {"id":3,"slug":"glyphbound","title":"Glyphbound","author":"R. Silva","rating":8,"short_description":"Puzzle-adventure game","full_review":"<p>Puzzles are clever and narrative is subtle.</p>"},
+    {"id":4,"slug":"midnight-vinyls","title":"Midnight Vinyls","author":"L. Ortega","rating":7.5,"short_description":"Late-night jazz collection","full_review":"<p>Evokes the small hours with warm tones.</p>"},
+    {"id":5,"slug":"parallel-lines","title":"Parallel Lines","author":"S. Patel","rating":7,"short_description":"Character-driven road movie","full_review":"<p>Patient and quietly devastating story.</p>"},
+    {"id":6,"slug":"fragmented-worlds","title":"Fragmented Worlds","author":"E. Nakamura","rating":8.8,"short_description":"Speculative short stories","full_review":"<p>Stories leave you thinking long after reading.</p>"},
+    {"id":7,"slug":"skyforge-legends","title":"Skyforge Legends","author":"M. Gomez","rating":9.2,"short_description":"RPG with deep crafting","full_review":"<p>Robust systems that feel meaningful.</p>"},
+    {"id":8,"slug":"sunflower-cafe","title":"Sunflower Cafe","author":"J. Malik","rating":6.9,"short_description":"Cozy café novel","full_review":"<p>Charming but predictable.</p>"},
+    {"id":9,"slug":"neon-afterglow","title":"Neon Afterglow","author":"K. Park","rating":8.3,"short_description":"Electronic music album","full_review":"<p>Pulsating rhythms with gorgeous synth.</p>"},
+    {"id":10,"slug":"the-last-lighthouse","title":"The Last Lighthouse","author":"B. Cunningham","rating":8.1,"short_description":"Eerie thriller movie","full_review":"<p>Uses atmosphere to build dread effectively.</p>"}
+  ]
+}
